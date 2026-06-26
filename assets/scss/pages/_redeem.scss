@@ -1,0 +1,327 @@
+.heading-page-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    h1 {
+        margin-bottom: 0;
+    }
+}
+.back-redeem {
+    background: url("../images/icons/icon-back.svg")no-repeat left center;
+    padding-left: 20px;
+    &:hover {
+        opacity: 0.8;
+    }
+    &.back-mb {
+        display: none;
+        @media screen and (max-width: 767px) {
+            display: block;
+            margin: 20px 0 30px;
+        }
+    }
+     &.back-dt {
+        display: block;
+        @media screen and (max-width: 767px) {
+            display: none;
+
+        }
+    }
+}
+.inner-restaurant {
+    .ttl-2 {
+        font-weight: 600;
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+    img {
+       width: 100%;
+       max-width: 850px; 
+    }
+}
+.ttl-line {
+    font-weight: 600;
+    padding-bottom: 13px;
+    margin-bottom: 23px;
+    border-bottom: 1px solid #C4C4C4;
+}
+.inner-redeem {
+    .form-group {
+        @media screen and (max-width: 767px) {
+            .number-spinner {
+                padding-right: 10px;
+            }
+        }
+        .form-label {
+            font-weight: 400;
+        }
+        .form-static {
+            font-weight: 600;
+        }
+        .number-field {
+            max-width: 227px;
+            @media screen and (max-width: 767px) {
+                max-width: 100%;
+            }
+        }
+        .number-field {
+            flex-wrap: nowrap;
+            .number-input {
+                width: 100%;
+                text-align: center;
+                font-size: 15px;
+                font-weight: 600;
+            }
+        }
+    }
+    .inner {
+        margin-bottom: 60px;
+        @media screen and (max-width: 767px) { 
+            margin-bottom: 40px;
+        }
+    }
+    .inner-metho {
+       
+        .progress-fill-red .range-slider__range {
+            background: url("../images/icons/point.svg")no-repeat;
+        }
+    }
+    .btn-submit-primary {
+        min-width: 130px;
+    }
+}
+.inner-method {
+    background-color: transparent;
+    padding: 0;
+    box-shadow: none;
+    margin-bottom: 20px;
+    &.account-upgrade-section {
+        .conditions-grid {
+            display: block;
+        }
+        .condition-card {
+            max-width: 485px;
+            @media screen and (max-width: 960px) {
+                max-width: 100%;
+            }
+            .progress-bar {
+                overflow: visible;
+                .progress-fill.progress-fill-red .range-slider__thumb {
+                    position:  relative;
+                    &:nth-child(2) {
+                        display: none;
+                    }
+                    &::before {
+                        content: "";
+                        position: absolute;
+                        right: -16px;
+                        background: url("../images/icons/icon-points.png")no-repeat;
+                        width: 28px;
+                        height: 28px;
+                        z-index: 99;
+                        background-size: cover;
+                        top: -11px;
+                    }
+                }
+            }
+        }
+    }
+    .range-slider__thumb {
+        &[data-upper] {
+            margin-top: -8px;
+        }
+        &[data-lower] {
+            &::before {
+                display: none;
+            }
+        }
+    }
+}
+.form-redeem-points {
+    display: flex;
+    max-width: 300px;
+    .form-control {
+        max-width: 135px;
+        color: #AFAFAF;
+        font-weight: 600;
+        text-align: center;
+        margin: 0 10px;
+        &::placeholder {
+           color: #AFAFAF; 
+        }
+    }
+}
+.wrapper-by-cash {
+    padding-bottom: 20px;
+    margin-bottom: 35px;
+    border-bottom: 1px solid #C4C4C4;
+    @media screen and (max-width: 767px) { 
+        padding-bottom: 12px;
+        margin-bottom: 50px;
+    }
+}
+.inner-by-cash {
+    max-width: 370px;
+     @media screen and (max-width: 767px) { 
+        display: none;
+     }
+    .form-group {
+        display: flex;
+        justify-content: space-between;
+    }
+}
+.tab-redeem {
+    margin-top: 50px;
+    ol {
+        list-style-type: decimal;
+    }
+    ul {
+        list-style-type: initial;
+    }
+    li {
+        margin-bottom: 5px;
+    }
+    .contact-info {
+        text-decoration: underline;
+    }
+    .tab-labels {
+        border-bottom: 1px solid #D9D9D9;
+        padding-bottom: 8px;
+    }
+    .tab-header {
+        @media screen and (max-width: 767px) { 
+            margin-bottom: 0;
+        }
+        .tab-labels .tab-item {
+            padding: 0 15px;
+            font-size: 15px;
+            &:first-child {
+                border-right: 0;
+            }
+            &.active {
+                color: black;
+                position: relative;
+                &::before {
+                    content: "";
+                    position: absolute;
+                    bottom: -8px;
+                    left: 0;
+                    width: 100%;
+                    height: 3px;
+                    background: $btn-primary;
+                }
+            }
+        }
+    }
+}
+.block-redeem {
+    .block-webform.block-webform-block {
+        width: 928px;
+        margin: 0 auto;
+        padding-bottom: 60px;
+        @media screen and (max-width: 767px) {
+            width: 100%;
+            padding-bottom: 50px;
+        }
+    }
+    .logo {
+        padding-bottom: 20px;
+        margin-bottom: 28px;
+        border-bottom: 1px solid $border-color;
+        text-align: center;
+        img {
+            max-width: 190px;
+        }
+    }
+    p {
+        font-size: 18px;
+        margin-bottom: 35px;
+        padding: 0 40px;
+        text-align: center;
+        @media screen and (max-width: 767px) {
+            padding: 0;
+        }
+        strong {
+            font-weight: 600;
+        }
+        a {
+            display: block;
+            font-weight: 500;
+            word-wrap: break-word;
+        }
+    }
+    .popup-redeem-form {
+        max-width: 550px;
+        margin: 0 auto;
+        .form-group {
+            display: flex;
+            align-items: initial;
+            @media screen and (max-width: 767px) {
+                display: block;
+                .form-label {
+                    margin-bottom: 10px;
+                }
+                .group-sent-code {
+                    p {
+                        text-align: left;
+                    }
+                }
+            }
+            .form-control {
+                max-width: 331px;
+                 @media screen and (max-width: 767px) {
+                    max-width: 100%;
+                 }
+            }
+            p {
+                padding: 0;
+                color: #26A6D1;
+                font-weight: 600;
+                margin-top: 10px;
+                font-size: 15px;
+            }
+            .form-label {
+                font-size: 18px;
+                font-weight: 400;
+                margin-top: 9px;
+            }
+        }
+        .inner-btn-redeem {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            @media screen and (max-width: 767px) {
+                flex-direction: column;
+            }
+            .btn-submit-primary {
+                min-width: 209px;
+                @media screen and (max-width: 767px) {
+                    margin-bottom: 35px;
+                }
+            }
+            .resend {
+                color: #939393;
+                margin-left: 30px;
+            }
+        }
+    }
+
+}
+.mfp-wrap .mfp-container {
+    @media screen and (max-width: 900px) {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+.form-redem-no-point {
+    .form-group-label {
+        margin-bottom: 20px;
+    }
+    .form-redeem {
+        .form-control {
+            max-width: 90px;
+        }
+    }
+    .email {
+        font-weight: 600;
+    }
+}

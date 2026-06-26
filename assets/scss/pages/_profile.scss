@@ -1,0 +1,32 @@
+.profile-info {
+    .item-info {
+        display: flex;
+        margin-bottom: 30px;
+        gap: 0 26px;
+        span {
+            display: block;
+            &.label {
+                min-width: 255px;
+                font-weight: 600;
+            }
+            &.info {
+                overflow-wrap: anywhere;
+            }
+        }
+    }
+    @include responsive-set("mobile") {
+        .item-info {
+            &:last-child {
+                margin-bottom: 0;
+            }
+            span {
+                &.label {
+                    flex-shrink: 0;
+                    min-width: auto;
+                    max-width: 139px;
+                    width: 50%;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,34 @@
+.form-gift-code {
+    max-width: 460px;
+    .ttl-2 {
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 20px;
+    }
+    .txt-receiving {
+        margin-bottom: 20px;
+        @media screen and (max-width:767px) {
+            margin-bottom: 40px;
+        }
+    }
+    .form-label {
+        font-weight: 600;
+    }
+    .btn-submit-primary {
+        background: #BC2931;
+        padding: 5.5px 30px;
+        font-size: 15px;
+        font-weight: 400;
+        @media screen and (max-width:767px) {
+            margin: 0;
+        }
+    }
+    .form-group {
+        @media screen and (max-width:767px) {
+            display: block;
+            .form-control {
+                margin-bottom: 22px;
+            }
+        }
+    }
+}

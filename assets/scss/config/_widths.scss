@@ -1,0 +1,391 @@
+.w-313 {
+  width: rem(313px);
+  height: rem(410px);
+}
+
+.w-420 {
+  width: rem(320px);
+  height: rem(240px);
+
+  @include responsive-set("tablet") {
+    width: rem(425px);
+    height: rem(319px);
+  }
+
+  @include responsive-set("desktop") {
+    width: rem(420px);
+    height: rem(315px);
+  }
+  position: relative;
+}
+.w-420-job-tile {
+  width: auto;
+  height: auto;
+
+  @include responsive-set("tablet") {
+    min-height: rem(319px);
+    width: auto;
+    height: rem(319px);
+    max-height: fit-content;
+  }
+
+  @include responsive-set("desktop") {
+    width: rem(420px);
+    height: rem(327px);
+  }
+}
+
+.w-420-csr {
+  width: rem(320px);
+  height: rem(240px);
+  position: relative;
+  @include responsive-set("tablet") {
+    width: rem(388px);
+    height: rem(266px);
+  }
+
+  @include responsive-set("desktop") {
+    width: rem(420px);
+    height: rem(315px);
+  }
+}
+
+.w-420-csr-save-more {
+  width: 100%;
+  height: rem(240px);
+  position: relative;
+  @include responsive-set("tablet") {
+    width: 100%;
+    height: rem(266px);
+  }
+
+  @include responsive-set("desktop") {
+    width: rem(420px);
+    height: rem(315px);
+  }
+}
+
+.w-416-312 {
+  width: rem(320px);
+  height: rem(240px);
+
+  @include responsive-set("tablet") {
+    width: rem(359px);
+    height: rem(272px);
+  }
+
+  @include responsive-set("desktop") {
+    width: rem(416px);
+    height: rem(312px);
+  }
+}
+.w-635 {
+  width: rem(635px);
+  height: rem(476px);
+
+  @include responsive-set("tablet") {
+    width: rem(635px);
+    height: rem(319px);
+  }
+  @include responsive-set("mobile") {
+    width: rem(320px);
+    height: rem(319px);
+  }
+
+  @media only screen and (min-width: 1200px) and (max-width: 1300px) {
+    /* Added this only for this specific Scenario only. */
+    width: 515px !important;
+    height: 476px !important;
+  }
+  @include responsive-set("desktop") {
+    width: rem(635px);
+    height: rem(476px);
+  }
+}
+
+.w-416-long {
+  width: rem(416px);
+  height: rem(555px);
+  position: relative;
+  @include responsive-set("tablet") {
+    width: rem(416px);
+    height: rem(552px);
+  }
+  @include responsive-set("mobile") {
+    width: rem(347px);
+    height: rem(463px);
+  }
+}
+
+.w-720 {
+  width: rem(720px);
+  height: rem(380px);
+}
+
+.w-720-tile {
+  width: rem(720px);
+  height: rem(405px);
+  @include responsive-set("upto-tablet") {
+    width: 100%;
+  }
+}
+
+.w-416 {
+  width: rem(416px);
+  height: rem(312px);
+}
+
+.w-1270 {
+  width: 1270px;
+  height: 636px;
+}
+
+.w-420-560 {
+  width: rem(320px);
+  height: rem(427px);
+
+  @include responsive-set("tablet") {
+    width: rem(338px);
+    height: rem(451px);
+  }
+
+  @include responsive-set("desktop") {
+    width: rem(420px);
+    height: rem(560px);
+  }
+}
+
+.w-420-276 {
+  width: rem(320px);
+  height: rem(201px);
+
+  @include responsive-set("tablet") {
+    width: rem(338px);
+    height: rem(211px);
+  }
+
+  @include responsive-set("desktop") {
+    width: rem(420px);
+    height: rem(276px);
+  }
+}
+
+.w-420-width-only {
+  width: rem(320px);
+
+  @include responsive-set("tablet") {
+    width: rem(338px);
+  }
+
+  @include responsive-set("desktop") {
+    width: rem(420px);
+  }
+}
+
+.w-416-responsive {
+  width: rem(335px);
+  height: rem(251px);
+
+  @include responsive-set("tablet") {
+    width: rem(343px);
+    height: rem(257px);
+  }
+  @include responsive-set("desktop") {
+    width: rem(416px);
+    height: rem(312px);
+  }
+}
+
+.w-416-312-responsive {
+  width: rem(320px);
+  height: rem(240px);
+
+  @include responsive-set("tablet") {
+    width: rem(338px);
+    height: rem(254px);
+  }
+
+  @include responsive-set("desktop") {
+    width: rem(416px);
+    height: rem(312px);
+  }
+}
+
+.w-320 {
+  width: rem(320px);
+  height: rem(251px);
+
+  @include responsive-set("tablet") {
+    width: rem(310px);
+    height: rem(360px);
+  }
+  @include responsive-set("desktop") {
+    width: 100%;
+    height: rem(200px);
+  }
+}
+.w-630-474 {
+  width: rem(320px);
+  height: rem(240px);
+
+  @include responsive-set("tablet") {
+    width: rem(338px);
+    height: rem(254px);
+  }
+
+  @include responsive-set("desktop") {
+    width: rem(630px);
+    height: rem(474px);
+  }
+}
+
+.w-responsive-700 {
+  width: 100%;
+  height: rem(560px);
+
+  @include responsive-set("desktop") {
+    height: rem(700px);
+  }
+}
+.w-responsive-700-g {
+  width: 100%;
+  height: rem(700px);
+
+  @include responsive-set("desktop") {
+    height: rem(700px);
+  }
+}
+
+.w-responsive-650 {
+  width: 100%;
+  height: rem(580px);
+
+  @include responsive-set("tablet") {
+    height: rem(650px);
+  }
+  @include responsive-set("desktop") {
+    height: rem(650px);
+  }
+}
+
+.w-420-312-card {
+  width: rem(320px);
+  height: rem(240px);
+
+  @include responsive-set("tablet") {
+    width: rem(338px);
+    height: rem(253px);
+  }
+
+  @include responsive-set("desktop") {
+    width: rem(416px);
+    height: rem(312px);
+  }
+}
+
+.w-842 {
+  width: rem(320px);
+  height: rem(300px);
+  position: relative;
+
+  @include responsive-set("tablet") {
+    width: rem(686px);
+    height: rem(473px);
+  }
+
+  @include responsive-set("desktop") {
+    width: rem(842px);
+    height: rem(473px);
+  }
+}
+.w-635-480-card {
+  width: rem(320px);
+  height: rem(370px);
+
+  @include responsive-set("tablet") {
+    width: rem(690px);
+    height: rem(480px);
+  }
+
+  @include responsive-set("desktop") {
+    width: rem(635px);
+    height: rem(480px);
+  }
+}
+
+.w-responsive-400 {
+  width: 100%;
+  height: rem(281px);
+
+  @include responsive-set("above-mobile") {
+    height: rem(400px);
+  }
+}
+
+.w-206 {
+  width: 280px;
+  height: rem(50px);
+}
+
+.h-banner-720 {
+  width: 100%;
+  height: rem(180px);
+
+  @include responsive-set("tablet") {
+    height: rem(386px);
+  }
+
+  @include responsive-set("desktop") {
+    height: rem(720px);
+  }
+}
+
+.w-416-560 {
+  width: rem(416px);
+  height: rem(560px);
+
+  @include responsive-set("tablet") {
+    width: rem(416px);
+    height: rem(500px);
+  }
+  @include responsive-set("mobile") {
+    width: rem(375px);
+    height: rem(540px);
+  }
+}
+
+.w-850 {
+  width: rem(320px);
+  height: rem(312px);
+  position: relative;
+  @include responsive-set("tablet") {
+    min-height: rem(312px);
+    width: rem(416px);
+    height: rem(312px);
+    max-height: fit-content;
+  }
+
+  @include responsive-set("desktop") {
+    width: rem(850px);
+    height: rem(473px);
+  }
+}
+
+.w-420-417 {
+  width: rem(420px);
+  height: rem(417px);
+
+  @include responsive-set("tablet") {
+    width: rem(338px);
+    height: rem(338px);
+  }
+  @include responsive-set("mobile") {
+    width: rem(320px);
+    height: rem(320px);
+  }
+}
+
+/* Geeric class for margin */
+.m-auto {
+  margin: 0 auto;
+}

@@ -1,0 +1,38 @@
+@mixin responsive-set($breakpoint) {
+  @if map-has-key($breakpoints, $breakpoint) {
+    @media #{map-get($breakpoints, $breakpoint)} {
+      @content;
+    }
+  }
+}
+
+@mixin media-hover {
+  @media (hover: hover) {
+    @content;
+  }
+}
+@mixin grid-column($start: auto, $span: 1){
+  grid-column: #{$start}/#{$start + $span}; 
+  @content;
+}
+@mixin button-skin( $background_color: $btn-primary, $border_color: transparent,  $border_radius: 0) {
+  font-family: $font-primary;
+  color: #fff;
+  font-weight: 500;
+  padding: 18px 30px;
+  display: block;
+  width: fit-content;
+  font-size: 16px;
+  background-color: $background_color;
+  text-decoration: none;
+  transition: all .3s ease;
+  @media (hover: hover) {
+    &:hover {
+      background-color: $btn-primary-hov;
+      transition: all .3s ease;
+    }
+  }
+  @include responsive-set("mobile") {
+    padding: 13px 28px;
+  }
+}

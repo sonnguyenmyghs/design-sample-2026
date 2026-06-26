@@ -1,0 +1,192 @@
+.booking-page {
+    @media (max-width: 767px) {
+        padding-bottom: 96px;
+        .form-wrapper {
+            margin-bottom: 0;
+
+        }
+    }
+}
+.booking-container {
+    &.history-container {
+        border-top: 0;
+        margin-top: -23px;
+        padding-top:0;
+        @media (max-width: 767px) {
+            margin-bottom: 0;
+            margin-top: 0;
+        }
+    }
+    .header-line {
+        border: 0;
+        border-top: 1px solid #eee;
+        margin: 15px 0;
+     }
+    .responsive-table {
+        width: 100%;
+        border-collapse: collapse;
+        @media (min-width: 768px) {
+            thead th { 
+                text-align: left;
+                padding: 10px 10px;
+                font-weight: 500;
+                border-bottom: 1px solid #C4C4C4;;
+                letter-spacing: -0.325px;
+             }
+            tbody td { 
+                padding: 10px 10px;
+                border-bottom: 1px solid #f5f5f5;
+                 &.text-number {
+                    padding-left: 30px;
+                }
+             }
+        }
+        @media (max-width: 767px) {
+            display: block;
+            thead { 
+                display: none;
+             }
+            tbody, tr, td { 
+                display: block; 
+                width: 100%;
+             }
+
+            tr {
+                border: 1px solid #333;
+                border-radius: 8px;
+                margin-bottom: 20px;
+                background: #fff;
+                &:last-child {
+                    margin-bottom: 0;
+                }
+            }
+
+            td {
+                display: flex;
+                justify-content: space-between;
+                padding: 10px 15px;
+                text-align: right;
+                &:first-child {
+                    border-bottom: 1px solid black;
+                    margin-bottom: 10px;
+                    padding-bottom: 15px;
+                }
+                &::before {
+                    content: attr(data-label);
+                    font-weight: 500;
+                    color: #666;
+                    text-align: left;
+                }
+            }
+        }
+    }
+
+    .empty-msg { 
+        text-align: left;
+        padding: 20px 0;
+        font-weight: 300;
+        font-size: 13px;
+        @include responsive-set("mobile") {
+            padding: 39px 20px;
+            border-radius: 5px;
+            border: 1px solid #C4C4C4;
+            text-align: center;
+            margin-bottom: 0;
+        }
+     }
+}
+  .tab-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-bottom: 25px;
+        @media (max-width: 767px) {
+            padding-top: 0;
+            margin-bottom: 45px;
+            flex-direction: column;
+            gap: 0;
+        }
+        .tab-labels {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 22px;
+            @media (max-width: 767px) {
+                margin-bottom: 30px;
+            }
+            .tab-item {
+                cursor: pointer;
+                font-size: 18px;
+                font-weight: 300;
+                line-height: 1.4;
+                &:first-child {
+                    border-right: 1px solid rgba(0, 0, 0, 0.15);
+                    padding-right: 18px;
+                    margin-right: 5px;
+                }
+                &.active { 
+                    color: $btn-primary;
+                    font-weight: 600;
+                 }
+            }
+            .divider { color: #ccc; }
+        }
+
+        .tab-controls {
+            display: flex;
+            gap: 15px;
+            flex-grow: 1;
+            justify-content: flex-end;
+            @media (max-width: 767px) {
+                display: block;
+                padding: 0 30px;
+                width: 337px;
+                max-width: 100%;
+                .select-wrapper {
+                    margin-bottom: 20px;
+                }
+            }
+            select {
+                border: none;
+                border-bottom: 1px solid black;
+                outline: none;
+                padding: 5px;
+                min-width: 170px;
+                background-color: transparent;
+                border-radius: 0;
+                font-weight: 300;
+                letter-spacing: -0.375px;
+            }
+            .search-wrapper {
+                position: relative;
+                border: 1px solid #ccc;
+                padding: 5px 10px;
+                background: white;
+                input { 
+                    border: none;
+                    outline: none;
+                    color: #AFAFAF;
+                    font-weight: 300;
+                 }
+                &::before {
+                    content: "";
+                    position: absolute;
+                    top: 8px;
+                    right: 9px;
+                    background: url("../images/icons/icon-search.svg")no-repeat right center;
+                    background-size: cover;
+                    width: 16px;
+                    height: 16px;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+    .tab-content {
+        display: none; 
+        &.active { 
+            display: block;
+            }
+    }

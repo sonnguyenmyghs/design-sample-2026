@@ -1,0 +1,349 @@
+.footer-container {
+    background-color: black;
+    color: white;
+    padding: 40px 60px 20px;
+    @media screen and (max-width: 767px) {
+        padding: 100px 35px 20px;
+        background-color: #231f20;
+    }
+    .core-main-footer {
+        position: relative;
+    }
+
+    // Brand Logos
+    .footer-brand-logos {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        list-style: none;
+        padding: 0 0 35px 0;
+        margin: 0;
+        border-bottom: 1px solid #666;
+        flex-wrap: wrap;
+        @media screen and (max-width: 1440px) {
+            justify-content: center;
+        }
+
+        li {
+            background-size: contain;
+            background-repeat: no-repeat;
+            a {
+                color: transparent;
+                height: 100%;
+                display: block;
+            }
+            &.icon_centarareserve {
+                background-size: contain;
+                border-bottom: 0 none;
+                background-image: url("../images/brand-logo/reserve-mono.svg");
+                width: 228px;
+                @media screen and (max-width: 576px) {
+                    width: 150px;
+                }
+            }
+            &.icon_boutique {
+                background-image: url("../images/brand-logo/boutique-mono.svg");
+                background-size: cover;
+                @media screen and (max-width: 576px) {
+                    width: 101px;
+                }
+            }
+            &.icon_centaragrand {
+                background-image: url("../images/brand-logo/grand-mono.svg");
+                @media screen and (max-width: 576px) {
+                    width: 85px;
+                    background-size: cover;
+                }
+            }
+            &.icon_centara {
+                background-image: url("../images/brand-logo/centara-mono.svg");
+                @media screen and (max-width: 576px) {
+                    width: 81px;
+                    background-size: cover;
+                }
+            }
+            &.icon_centra {
+                background-image: url("../images/brand-logo/centara-life.svg");
+                @media screen and (max-width: 576px) {
+                    width: 73px;
+                    background-size: cover;
+                }
+            }
+            &.icon_cosihotels {
+                background-image: url("../images/brand-logo/cosi-mono.svg");
+                @media screen and (max-width: 576px) {
+                    width: 78px;
+                    background-size: cover;
+                }
+            }
+            &.icon_spa_cenveree {
+                background-image: url("../images/brand-logo/spa.svg");
+                width: 208px;
+                @media screen and (max-width: 576px) {
+                    width: 141px;
+                    background-size: cover;
+                }
+            }
+            &.icon_centara_the_1 {
+                background-image: url("../images/brand-logo/centara-the-1.svg");
+                width: 157px;
+                @media screen and (max-width: 576px) {
+                    width: 106px;
+                    background-size: cover;
+                }
+            }
+            margin: 0 0 10px !important;
+            background-position: center;
+            width: 150px;
+            height: 55px;
+            @media screen and (max-width: 576px) {
+                width: 87px;
+                height: 42px;
+            }
+            &:hover {
+                transform: scale(0.8);
+                -webkit-transition: all 0.5s;
+            }
+        }
+    }
+
+    .divider {
+        border: 0;
+        border-top: 1px solid #333;
+        margin: 0;
+    }
+
+    // Layout Grid
+    .footer-content-grid {
+        display: flex;
+        gap: 15px;
+        padding: 40px 0;
+        border-bottom: 1px solid #666;
+        @media screen and (max-width: 767px) {
+            flex-direction: column;
+        }
+
+        .footer-column {
+            ul.menu {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                li {
+                    margin-bottom: 15px;
+                    a {
+                        color: #fff;
+                        text-decoration: none;
+                        font-size: 15px;
+                        &:hover {
+                            opacity: 0.7;
+                        }
+                    }
+                }
+            }
+
+            h3,
+            label {
+                display: block;
+                font-size: 14px;
+                margin-bottom: 18px;
+                font-weight: normal;
+            }
+        }
+    }
+
+    // Social & Payments
+    .social-icons {
+        display: flex;
+        gap: 15px;
+        list-style: none;
+        padding: 0;
+        margin-bottom: 30px;
+        @media screen and (max-width: 767px) {
+            gap: 10px;
+        }
+        a {
+            display: block;
+            width: 19px;
+            height: 19px;
+            &.icon_facebook {
+                background: url("../images/icons/facebook-white.svg") no-repeat;
+            }
+            &.icon_instagram {
+                background: url("../images/icons/instagram-white.svg") no-repeat;
+            }
+            &.icon_line {
+                background: url("../images/icons/line-white.svg") no-repeat;
+            }
+            &.icon_youtube {
+                background: url("../images/icons/youtube-white.svg") no-repeat;
+            }
+        }
+    }
+
+    .payment-icons {
+        display: flex;
+        gap: 8px;
+        list-style: none;
+        padding: 0;
+        li {
+            width: 40px;
+            height: 40px;
+            background: white;
+            border-radius: 0.25rem;
+            padding: 0.1875rem;
+            &.icon_mastercard {
+                a {
+                    background-image: url("../images/brand-logo/master-card.svg");
+                }
+            }
+            &.icon_visacard {
+                a {
+                    background-image: url("../images/brand-logo/visa.svg");
+                }
+            }
+            &.icon_amex {
+                a {
+                    background-image: url("../images/brand-logo/amex.svg");
+                }
+            }
+            &.icon_wechatpay {
+                a {
+                    background-image: url("../images/brand-logo/wechatpay.svg");
+                }
+            }
+            &.icon_unionpay {
+                a {
+                    background-image: url("../images/brand-logo/union-pay.svg");
+                }
+            }
+            a {
+                display: inline-block;
+                font-size: 0;
+                vertical-align: top;
+                width: 2rem;
+                height: 2rem;
+                cursor: default;
+                background-size: contain;
+                background-repeat: no-repeat;
+                background-position: center;
+            }
+        }
+    }
+    .menu--centara-the-1-footer {
+        width: 45%;
+        min-height: 170px;
+        display: inline-block;
+        display: inline-block;
+        -webkit-column-count: 3;
+        -moz-column-count: 3;
+        column-count: 3;
+        @media screen and (max-width: 767px) {
+            width: 100%;
+            -webkit-column-count: 2;
+            -moz-column-count: 2;
+            column-count: 2;
+            order: 1;
+        }
+        ul {
+            padding-left: 0;
+            li {
+                margin-bottom: 1rem;
+                a {
+                    color: white;
+                    @media screen and (max-width: 767px) {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+    }
+    .footer-column {
+        @media screen and (max-width: 767px) {
+            order: 3;
+            &.newsletter-col {
+                order: 2;
+                margin-bottom: 25px;
+            }
+        }
+    }
+
+    // Newsletter Button
+    .newsletter-col {
+        .btn--primary {
+            background-color: #a12a23;
+            color: #fff;
+            text-decoration: none;
+            padding: 12px 40px;
+            display: inline-block;
+            font-size: 15px;
+            &:hover {
+                background-color: #c44149;
+                transition: all ease 0.5s;
+            }
+        }
+    }
+
+    // Back to Top
+    .back-to-top {
+        position: absolute;
+        scroll-behavior: smooth;
+        top: 0;
+        right: 0;
+        z-index: 8;
+        margin: 9.5rem 5.375rem 0 0;
+        @media screen and (max-width: 767px) {
+            margin: 0 auto;
+            top: -67px;
+            right: -5px;
+        }
+        a {
+            width: 51px;
+            height: 51px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            background: url("../images/icons/icon-back-top.svg") no-repeat;
+            background-size: cover;
+            @media screen and (max-width: 767px) {
+                width: 45px;
+                height: 45px;
+            }
+            &:hover {
+                border-color: white;
+            }
+        }
+    }
+
+    // Footer Bottom
+    .footer-bottom {
+        display: flex;
+        justify-content: space-between;
+        padding-top: 20px;
+        font-size: 12px;
+        color: #999;
+        @media screen and (max-width: 767px) {
+            display: block;
+            text-align: center;
+        }
+
+        .menu {
+            display: flex;
+            list-style: none;
+            padding: 0;
+            gap: 25px;
+            @media screen and (max-width: 767px) {
+                justify-content: center;
+            }
+            a {
+                color: white;
+                text-decoration: none;
+                font-size: 10px;
+            }
+        }
+        .copyright {
+            color: white;
+            font-size: 10px;
+        }
+    }
+}

@@ -1,0 +1,220 @@
+.account-dashboard {
+  .support-links {
+      margin-top: 35px;
+      a {
+         font-weight: 700;
+         margin-left: 15px;
+         background: url("../images/icons/icon-here.svg")no-repeat left center;
+         padding-left: 20px;
+      }
+  }
+}
+.account-dashboard {
+   margin-top: 45px;
+   border-top: 1px solid #C4C4C4;
+   padding-top: 20px;
+   min-width: 0;
+   .table-container {
+      width: 100%;
+      overflow-x: auto;
+   }
+  @media (max-width: 767px) {
+  .redemption-section {
+    max-width: 100%; 
+    .redemption-summary {
+      background-color: #ebe7e0;
+      padding: 20px;
+      border-radius: 4px;
+      font-size: 13px;
+      .summary-header {
+        margin-bottom: 20px;
+      }
+      .summary-row {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 15px;
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}
+}
+.history-container.history-container-dt {
+  border-top: 0;
+  padding-top: 0;
+  @media screen and (max-width: 767px) {
+    display: none;
+  }
+}
+.redemption-section {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .empty-box {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 31px 20px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 13px;
+    letter-spacing: -0.325px;
+    font-weight: 300;
+  }
+  .account-dashboard {
+    .redemption-section {
+      width: 100%;
+      display: block;
+    }
+  }
+}
+tfoot {
+    background: rgba(187, 168, 136, 0.2);
+    tr {
+      td {
+        padding: 15px 10px;
+        text-align: center;
+        &.text-right {
+          text-align: right;
+          padding-right: 50px!important;
+          font-weight: 500;
+        }
+      }
+    }
+}
+.form-rw-history {
+  .form-group {
+      grid-template-columns: 350px 1fr;
+      @media screen and (max-width: 820px) {
+        grid-template-columns: 150px 1fr;
+        gap: 25px;
+      }
+      @media screen and (max-width: 500px) {
+        display: flex;
+        justify-content: space-between;
+        .form-label {
+            max-width: 183px;
+        }
+      }
+  }
+}
+.form-redemption {
+   .form-group {
+      grid-template-columns: 130px 1fr;
+  }
+}
+.account-redemption {
+  border-top: 0;
+  margin-top: 0;
+  padding-top:0;
+  .history-container {
+     border-top: 0;
+     padding-top: 10px;
+  }
+  @media screen and (max-width: 767px) {
+   tfoot {
+     display: table;
+     width: 100%;
+     tr {
+      display: block;
+       margin: 15px 10px;
+     }
+     td {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px;
+      border-bottom: 0;
+      text-align: right;
+      padding: 10px 15px;
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      &::before {
+        content: attr(data-label);
+        font-weight: 500d;
+        text-align: left;
+      }
+      &.text-right {
+        text-align: left;
+        display: block;
+      }
+      &.empty-row td {
+        display: block;
+        text-align: center;
+        padding: 40px 20px;
+        &::before { 
+          content: none;
+        }
+      }
+      &.empty-cell {
+        display: none;
+      }
+    }
+   }
+   .history-container {
+     border-top: 0;
+     padding-top: 10px;
+    .responsive-table tbody tr {
+      background: transparent;
+      border: 0;
+      padding: 0;
+      display: block;
+      td {
+         text-align: center;
+         font-size: 13px;
+         display:block;
+      }
+   }
+   }
+  }
+}
+@media screen and (max-width: 767px) {
+  .account-redemption-success {
+    border-top: 1px solid #C4C4C4;
+    margin-top: 30px;
+    .purchase-container {
+        margin-top: 22px;
+    }
+    .history-container .responsive-table tbody tr {
+       border: 1px solid black;
+       border-radius: 8px;
+       background: white;
+       padding: 15px 10px;
+       td {
+        display: flex;
+       }
+    }
+  }
+}
+
+.main-content,
+.right-part,
+.account-dashboard {
+  min-width: 0;
+}
+
+.history-container {
+  width: 100%;
+}
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    .transaction-table {
+      width: auto;         
+      min-width: 100%; 
+      white-space: nowrap;
+      table-layout: auto;
+
+    }
+}
+
+
+
+
+
+

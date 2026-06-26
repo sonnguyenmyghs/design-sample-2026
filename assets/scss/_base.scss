@@ -1,0 +1,219 @@
+body {
+    margin: 0;
+    color: #000;
+    font-size: 15px;
+    line-height: normal;
+    font-family: $font-primary;
+    font-weight: 400;
+    * {
+        box-sizing: border-box;
+    }
+    &.menu-open {
+        overflow: hidden;
+    }
+}
+h1 {
+    font-size: 22px;
+    font-weight: 400;
+    font-family: $font-heading;
+}
+.btn--primary {
+    @include button-skin();
+}
+ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: #000;
+}
+main {
+    padding-top: 155px;
+    background-color: $backgound-color;
+    @include responsive-set("upto-tablet") {
+        padding-top: 75px;
+    }
+    @include responsive-set("mobile") {
+        padding-top: 75px;
+    }
+}
+.main-content {
+    max-width: 1440px;
+    padding: 45px 35px;
+    margin: 0 auto;
+    &.flex-content {
+        display: flex;
+        gap: 48px;
+        @include responsive-set("mobile") {
+            flex-direction: column;
+            gap: 0;
+        }
+    }
+    .right-part {
+        width: 100%;
+    }
+    @media (max-width: 767px) {
+        padding: 0 20px 58px;
+        position: relative;
+        &::before {
+            content: "";
+            z-index: 4;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(#000, 0.5);
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        &.show-nav {
+            &::before {
+                opacity: 1;
+            }
+        }
+    }
+}
+.heading-page {
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid $border-color;
+    padding-top: 30px;
+    h1 {
+        margin-bottom: 0;
+    }
+}
+.text-center {
+    text-align: center;
+}
+.text-left {
+    text-align: left;
+}
+.text-right {
+    text-align: right;
+}
+.hide-on-mobile {
+    @media (max-width: 767px) {
+        display: none !important;
+    }
+}
+.hide-on-desktop {
+    @media (min-width: 768px) {
+        display: none !important;
+    }
+}
+.breadcrumb {
+    padding: 22px 35px;
+    margin-bottom: 0;
+    background-color: #fff;
+    ul {
+        list-style: none;
+        padding-left: 0;
+        margin-bottom: 0;
+        display: flex;
+        flex-wrap: wrap;
+        .b-centara__icon .icon__wrapper {
+            width: 26px;
+            height: 26px;
+            border: 1px solid #e5e5e5;
+            display: block;
+            background-repeat: no-repeat;
+            border-radius: 50%;
+            background-position: center;
+            background-size: 12px;
+            background-image: url("../images/icons/centara-favicon.svg");
+            &:hover {
+                background-color: $btn-primary;
+                background-image: url("../images/icons/centara-favicon-alt.svg");
+            }
+        }
+        li {
+            display: flex;
+            align-items: center;
+        }
+        li + li {
+            &::before {
+                content: "\e905";
+                font-family: "icomoon";
+                font-size: 10px;
+                display: block;
+                margin-left: 10px;
+                margin-right: 10px;
+            }
+        }
+    }
+
+    @media (max-width: 767px) {
+        padding: 14px 20px;
+    }
+}
+.pagination {
+    width: 100%;
+    ul {
+        width: 100%;
+        list-style: none;
+        padding-left: 0;
+        margin-bottom: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: 300;
+        font-size: 18px;
+        line-height: 156.1%;
+        color: #000000;
+        gap: 0 20px;
+        a {
+            transition: color 0.4s ease;
+            padding-left: 2px;
+            padding-right: 2px;
+            border-bottom: 1px solid transparent;
+            &:hover {
+                color: $btn-primary;
+            }
+        }
+        .last {
+            margin-left: 20px;
+        }
+        .first {
+            margin-right: 20px;
+        }
+        .last,
+        .first {
+            a {
+                font-weight: 600;
+                color: $btn-primary;
+                display: flex;
+                gap: 0 20px;
+                align-items: center;
+            }
+        }
+        .current {
+            font-weight: bold;
+            color: $btn-primary;
+            border-color: $btn-primary;
+        }
+    }
+    @media (max-width: 767px) {
+        ul {
+            font-size: 16px;
+            gap: 5px 23px;
+            li {
+                a {
+                    width: 16px;
+                    text-align: center;
+                }
+            }
+            .last,
+            .first {
+                margin: 0;
+                a {
+                    font-size: 0;
+                    gap: 0;
+                    justify-content: center;
+                }
+            }
+        }
+
+    }
+}

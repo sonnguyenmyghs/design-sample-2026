@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Centara the 1</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="generator" content="Centara 1">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital@0;1&display=swap" rel="stylesheet">
+         <style>
+             * {
+                box-sizing: border-box;
+            }
+            body {
+                margin: 0;
+            }
+            .container-login {
+                width: 100%;
+                max-width: 100%;
+                min-height: 100vh;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                align-items: center;
+                padding: 15px;
+                background-color: #ebebeb;
+                overflow: hidden;
+            }
+            .wrapper-login {
+                width: 450px;
+                background: #fff;
+                position: relative;
+                padding: 40px 60px;
+                box-shadow: 0 4px 15px 0 rgba(0, 0, 0, 0.08);
+                font-family: "Open Sans", sans-serif;
+                font-weight: normal;
+            }
+            .wrapper-login .logo {
+                display: block;
+                text-align: center;
+            }
+            .wrapper-login a {
+                color: #000;
+                text-decoration: unset;
+            }
+            .form-item {
+                display: flex;
+                flex-wrap: wrap;
+                margin-top: 15px;
+            }
+            .form-item label {
+                width: 100%;
+                font-size: 14px;
+                margin-bottom: 5px;
+            }
+            .form-item input {
+                width: 100%;
+                height: 35px;
+                border: 1px solid #CFCFCF;
+                background: #FFF;
+                max-width: 100%;
+                outline: none;
+                padding: 0 15px;
+            }
+            .wrap-pass {
+                display: flex;
+                width: 100%;
+                position: relative;
+            }
+            .wrap-pass .btn-eye {
+                position: absolute;
+                top: 7px;
+                cursor: pointer;
+                right: 10px;
+            }
+            .btn-eye .eye-close {
+                display: none;
+            }
+            .btn-eye.open .eye-open {
+                display: none;
+            }
+            .btn-eye.open .eye-close {
+                display: block;
+            }
+            .wrap-pass .eye-close {
+                width: 20px;
+            }
+            .wrap-forgot-check {
+                display: flex;
+                justify-content: space-between;
+                margin-top: 5px;
+                font-size: 12px;
+            }
+            .wrap-forgot-check a {
+                font-style: italic;
+                text-decoration: underline;
+                color: #000;
+            }
+            input[type="checkbox"]{
+                appearance: none;
+                border: 1px solid #CFCFCF;
+                width: 14px;
+                height: 14px;
+                transform: translateY(-0.01em);
+                display: grid;
+                place-content: center;
+                border-radius: 2px;
+                background-color: #fff;
+            }
+            input[type="checkbox"]::before {
+                content: "";
+                width: 8px;
+                height: 8px;
+                transform: scale(0);
+                margin-top: 3px;
+                background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='6' viewBox='0 0 7 6' fill='none'%3E%3Cpath d='M6.47852 0.478394L2.53046 4.76411L0.478516 2.54736' stroke='%23B5121B' stroke-width='0.956897' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+                transition: 0.2s all ease;
+                background-repeat: no-repeat;
+            }
+            input[type="checkbox"]:checked::before {
+                transform: scale(1);
+            }
+            .wrap-forgot-check  .remember {
+                display: flex;
+                gap: 3px;
+            }
+          
+            .btn-sign-in {
+                padding: 13px 40px;
+                width: 100%;
+                background-color: #B5121B;
+                font-size: 16px;
+                color: #fff;
+                border: none;
+                font-weight: 400;
+                margin-top: 30px;
+                text-align: center;
+            }
+            .btn-sign-in a {
+                color: #fff;
+            }
+            .sign-via {
+                width: 100%;
+                color: #B5121B;
+                font-weight: 600;
+                font-size: 14px;
+                text-align: center;
+                margin-top: 30px;
+            }
+            .list-socials ul {
+                display: flex;
+                list-style: none;
+                justify-content: center;
+                gap: 20px;
+                margin-top: 20px;
+                padding-left: 0;
+            }
+            .list-socials ul img {
+                height: 30px;
+                width: auto;
+            }
+            .text-register {
+                text-align: center;
+                color: #000;
+                font-size: 14px;
+                font-weight: 600;
+                margin: 40px auto 0;
+                padding-right: 20px;
+                position: relative;
+                 width: fit-content;
+            }
+             .text-register::after {
+                content: "";
+                width: 8.5px;
+                height: 13px;
+                position: absolute;
+                background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='13' viewBox='0 0 8 13' fill='none'%3E%3Cpath d='M0.916748 11.9167L6.41675 6.41675L0.916748 0.916748' stroke='%231E1E1E' stroke-width='1.83333' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+                background-repeat: no-repeat;
+                background-size: contain;
+                right: 0;
+                top: 50%;
+                transform: translateY(-50%);
+            }
+            .icon-centara img {
+                height: 35px;
+            }
+            @media (max-width: 767px) {
+                .container-login {
+                    padding: 0;
+                }
+                .wrapper-login {
+                    padding: 30px 20px 60px;
+                }
+                .wrapper-login h1 {
+                    font-size: 20px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container-login">
+            <div class="wrapper-login">
+                <div class="logo"><img src="logo.svg" alt=""></div>
+                <form class="login-form validate-form">
+                    <div class="form-item">
+                        <label>Email</label>
+                        <input type="email" placeholder="">
+                    </div>
+                    <div class="form-item">
+                        <label>Password</label>
+                        <div class="wrap-pass">
+                            <input type="password" id="password" placeholder="" style="padding-right: 40px;">
+                            <a class="btn-eye" onclick="togglePw()" title="Show password">
+                                <svg class="eye eye-open" xmlns="http://www.w3.org/2000/svg" width="19" height="13" viewBox="0 0 19 13" fill="none">
+                                    <g clip-path="url(#clip0_2720_17057)">
+                                    <path d="M18.7852 7.3788C16.9321 10.8564 13.3551 12.992 9.52007 12.9987C5.68506 13.0054 2.07379 10.8644 0.218137 7.38818C-0.0727125 6.84255 -0.0727125 6.15749 0.218137 5.6132C2.06589 2.14636 5.64426 0.00806641 9.48059 2.2685e-05C13.3169 -0.00802104 16.9058 2.12357 18.768 5.58639C19.0589 6.128 19.0892 6.80904 18.7852 7.38014V7.3788ZM17.6731 6.88545C17.8271 6.60794 17.8086 6.36127 17.6691 6.10923C16.0004 3.08747 12.8576 1.22669 9.47927 1.23473C6.10094 1.24278 2.98977 3.09954 1.32889 6.10923C1.18413 6.37199 1.18413 6.62939 1.32889 6.89215C2.99635 9.91257 6.14174 11.772 9.51875 11.7653C12.8958 11.7586 16.0056 9.90453 17.6731 6.88411V6.88545Z" fill="#8F8F8F"/>
+                                    <path d="M13.1948 6.49933C13.1948 8.57863 11.5405 10.2625 9.50059 10.2625C7.46069 10.2625 5.8064 8.57729 5.8064 6.49933C5.8064 4.42137 7.46069 2.73621 9.50059 2.73621C11.5405 2.73621 13.1948 4.42137 13.1948 6.49933ZM11.9814 6.49933C11.9814 5.10374 10.8706 3.97226 9.50059 3.97226C8.13056 3.97226 7.01981 5.10374 7.01981 6.49933C7.01981 7.89492 8.13056 9.0264 9.50059 9.0264C10.8706 9.0264 11.9814 7.89492 11.9814 6.49933Z" fill="#8F8F8F"/>
+                                    </g>
+                                    <defs>
+                                    <clipPath id="clip0_2720_17057">
+                                    <rect width="19" height="13" fill="white"/>
+                                    </clipPath>
+                                    </defs>
+                                </svg>
+                                <svg class="eye eye-close" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g id="style=linear"> <g id="eye-close"> <path id="vector" d="M15.6487 5.39489C14.4859 4.95254 13.2582 4.72021 12 4.72021C8.46997 4.72021 5.17997 6.54885 2.88997 9.71381C1.98997 10.9534 1.98997 13.037 2.88997 14.2766C3.34474 14.9051 3.83895 15.481 4.36664 16.0002M19.3248 7.69653C19.9692 8.28964 20.5676 8.96425 21.11 9.71381C22.01 10.9534 22.01 13.037 21.11 14.2766C18.82 17.4416 15.53 19.2702 12 19.2702C10.6143 19.2702 9.26561 18.9884 7.99988 18.4547" stroke="#8F8F8F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path> <path id="vector_2" d="M15 12C15 13.6592 13.6592 15 12 15M14.0996 9.85541C13.5589 9.32599 12.8181 9 12 9C10.3408 9 9 10.3408 9 12C9 12.7293 9.25906 13.3971 9.69035 13.9166" stroke="#8F8F8F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path> <path id="vector_3" d="M2 21.0002L22 2.7002" stroke="#8F8F8F" stroke-width="1.5" stroke-linecap="round"></path> </g> </g> </g></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="wrap-forgot-check">
+                        <a class="forgot">Forgot password?</a>
+                        <label class="remember">
+                            <span>Remember me</span> <input type="checkbox">
+                        </label>
+                    </div>
+                    <button class="btn-sign-in"><a href="#">Sign-in</a></button>
+                    <div class="sign-via">Or, sign-in via</div>
+                    <div class="list-socials">
+                        <ul>
+                            <li>
+                                <a href="#" class="social-btn social-the1">
+                                    <img src="./assets/images/login-social/icon-the1.svg" alt="icon the1"/>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="social-btn">
+                                    <img src="./assets/images/login-social/facebook.svg" alt="icon fb"/>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="social-btn" title="Google">
+                                    <img src="./assets/images/login-social/icon-in.svg" alt="icon in"/>
+                                </a>
+                            </li>
+                             <li>
+                                <a href="#" class="social-btn">
+                                    <img src="./assets/images/login-social/icon-google.svg" alt="icon google"/>
+                                </a>
+                             </li>
+                            <li>
+                                <a href="#" class="social-btn" title="X">
+                                    <img src="./assets/images/login-social/x.svg" alt="icon x"/>
+                                </a>
+                            </li>
+                            
+                        </ul>
+                    </div>
+                    <div class="text-register">
+                        <a href="#"><span>Not a member yet?</span> Register here</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <script>
+        function togglePw() {
+            const btn = document.querySelector('.btn-eye');
+            const input = document.getElementById('password');
+                input.type = input.type === 'password' ? 'text' : 'password';
+               btn.classList.toggle('open');
+            }
+        </script>
+    </body>
+</html>
+   

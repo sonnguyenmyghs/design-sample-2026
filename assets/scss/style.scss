@@ -1,0 +1,12 @@
+@import "mixins";
+@import "./config/index";
+
+@import "base";
+@import "./components/header";
+@import "./components/footer";
+@import "./components/language-currency-popup";
+@import "./components/nav-profile";
+@import "./components/form";
+@import "./components/table";
+
+@import "./pages/index";

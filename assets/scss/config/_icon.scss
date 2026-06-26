@@ -1,0 +1,38 @@
+$font-path: "../../assets/fonts" !default;
+@font-face {
+  font-family: "icomoon";
+  src: url("#{$font-path}/icomoon/icomoon.eot?v428mz");
+  src: url("#{$font-path}/icomoon/icomoon.eot?v428mz#iefix") format("embedded-opentype"),
+    url("#{$font-path}/icomoon/icomoon.ttf?v428mz") format("truetype"),
+    url("#{$font-path}/icomoon/icomoon.woff?v428mz") format("woff"),
+    url("#{$font-path}/icomoon/icomoon.svg?v428mz#icomoon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+.icon-long-arrow-right:before {
+  content: "\e900";
+}
+.icon-currency-arrow-down:before {
+  content: "\e901";
+}
+.icon-close:before {
+  content: "\e902";
+}
+.icon-language:before {
+  content: "\e903";
+}
+.icon-member:before {
+  content: "\e904";
+}
+.icon-nav-arrow-right:before {
+  content: "\e905";
+}
+.icon-search:before {
+  content: "\e906";
+}
+.icon-map-arrow-circle:before {
+  content: "\e907";
+}
+

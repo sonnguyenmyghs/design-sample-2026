@@ -1,0 +1,9 @@
+{
+    "scripts": {
+        "watch-sass": "npx sass assets/scss/style.scss:assets/css/style.css --watch",
+        "build-sass": "npx sass assets/scss/style.scss:assets/css/style.css"
+    },
+    "dependencies": {
+        "sass": "^1.98.0"
+    }
+}

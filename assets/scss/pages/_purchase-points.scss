@@ -1,0 +1,186 @@
+
+  .form-group {
+    .input-wrapper {
+      display: flex;
+      align-items: center;
+      flex: 1;
+
+      .select-field {
+        width: 100%;
+        max-width: 350px;
+        padding: 10px 15px;
+        border: 1px solid #ccc;
+        border-radius: 0;
+        appearance: none;
+        background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpolyline%20points%3D%226%209%2012%2015%2018%209%22%3E%3C/polyline%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 10px center;
+        background-size: 16px;
+        font-size: 15px;
+        cursor: pointer;
+
+        &:focus {
+          outline: 1px solid #999;
+        }
+      }
+
+      .unit {
+        margin-left: 20px;
+        font-weight: 600;
+      }
+
+      .cost-input-box {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        padding: 5px 15px;
+        background: white;
+        border: 1px solid #CFCFCF;
+        max-width: 305px;
+        @media screen and (max-width: 767px) {
+          max-width: 100%;
+        }
+
+        .currency {
+          font-weight: 600;
+          margin-right: 15px;
+          border-right: 1px solid #636363;
+          padding-right: 15px;
+        }
+
+        .input-field {
+          border: none;
+          outline: none;
+          width: 100%;
+          font-size: 15px;
+        }
+      }
+    }
+  }
+.form-purcha-points {
+  .form-group select {
+    max-width: 305px;
+    font-size: 15px;
+    @media screen and (max-width: 767px) {
+      max-width: 100%;
+    }
+  }
+  .txt-infor {
+      margin-bottom: 35px;
+  }
+}
+
+.purchase-container {
+    margin-top: 40px;
+    table {
+      th, td {
+        background: transparent;
+      }
+    }
+  .responsive-table {
+    width: 100%;
+    border-collapse: collapse;
+
+    thead {
+      display: none; 
+    }
+
+    tbody tr {
+      display: block;
+      border: 1px solid #000;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      padding: 15px 20px;
+      background: transparent;
+      @media screen and (max-width: 767px) {
+          padding: 15px 10px;
+      }
+    }
+
+    td {
+      display: flex;
+      flex-direction: column;
+      padding: 8px 0;
+      border: none;
+      &::before {
+        content: attr(data-label);
+        display: block;
+        color: #666;
+        font-weight: normal;
+        margin-bottom: 4px;
+      }
+    }
+    .status-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      @media screen and (max-width: 767px) {
+        justify-content: right;
+      }
+
+      .action-group {
+        display: flex;
+        align-items: center;
+        
+        .divider { margin: 0 10px; color: #ccc; }
+        .pay-now { 
+          color: #a32a2a; 
+          text-decoration: none; 
+          font-weight: 600; 
+        }
+      }
+    }
+    @media screen and (max-width: 767px) {
+      tbody {
+        tr td {
+          justify-content: space-between;
+          flex-direction: row;
+          padding: 5px 12px;
+          white-space: normal;
+        }
+      }
+    }
+
+    // --- DESKTOP DESIGN (>= 768px) ---
+    @media (min-width: 768px) {
+      thead {
+        display: table-header-group;
+        tr {
+          border: none;
+        }
+        th {
+          text-align: left;
+          padding: 15px 10px;
+          border-bottom: 1px solid #c4c4c4;
+          color: #666;
+          font-weight: normal;
+        }
+      }
+
+      tbody tr {
+        display: table-row;
+        border: none;
+        
+        &:nth-child(even) {
+          background-color: white;
+        }
+      }
+
+      td {
+        display: table-cell;
+        padding: 15px 10px;
+        border-bottom: 1px solid #eee;
+        font-weight: normal;
+
+        &::before {
+          display: none; 
+        }
+      }
+
+      .status-wrapper {
+        justify-content: flex-start; 
+      }
+    }
+  }
+}
